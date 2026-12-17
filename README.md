@@ -13,7 +13,16 @@ master strip for their menus.
 It is also built for agents: the app runs an [MCP](https://modelcontextprotocol.io) server, and
 anything you can do in the window, an agent can do through it, live, in the same undo history.
 
-It's a project for fun.
+## Why
+
+Ostinato is a project for fun. I'm using it to teach myself music production by building the
+tools, and to play with [Rune](https://github.com/anomalyco/rune) from
+[Anomaly](https://github.com/anomalyco), because I really like their tools. Don't expect a
+replacement for a commercial DAW.
+
+**Platforms:** I build and test it on macOS (Apple silicon). Rune and the audio stack are
+cross-platform, so Linux and Windows should work in theory, but I don't test them and can't
+promise they do.
 
 ## Run it
 
