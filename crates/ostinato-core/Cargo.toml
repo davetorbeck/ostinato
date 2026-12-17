@@ -1,0 +1,11 @@
+[package]
+name = "ostinato-core"
+description = "Session model, command bus, mixer and analysis for the Ostinato DAW"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+rune-audio.workspace = true

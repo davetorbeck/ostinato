@@ -1,0 +1,23 @@
+[workspace]
+resolver = "3"
+members = ["crates/ostinato-core", "crates/ostinato-engine", "crates/ostinato-mcp", "crates/ostinato"]
+default-members = ["crates/ostinato-core", "crates/ostinato-engine", "crates/ostinato-mcp", "crates/ostinato"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+ostinato-core = { path = "crates/ostinato-core" }
+ostinato-engine = { path = "crates/ostinato-engine" }
+ostinato-mcp = { path = "crates/ostinato-mcp" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+cpal = "0.18"
+# Pin every Rune crate to the same dev revision; `dev` is never rewritten.
+rune = { git = "https://github.com/anomalyco/rune", rev = "867889bac9ed5d1a665f2fe2480d0469c8a65cc6" }
+rune-audio = { git = "https://github.com/anomalyco/rune", rev = "867889bac9ed5d1a665f2fe2480d0469c8a65cc6" }
+
+[profile.dev.package."*"]
+opt-level = 2

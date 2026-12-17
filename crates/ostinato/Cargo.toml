@@ -1,0 +1,19 @@
+[package]
+name = "ostinato"
+description = "Ostinato: an open-source DAW built with Rust and Rune"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ostinato"
+path = "src/main.rs"
+
+[dependencies]
+ostinato-core.workspace = true
+ostinato-engine.workspace = true
+ostinato-mcp.workspace = true
+rune.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

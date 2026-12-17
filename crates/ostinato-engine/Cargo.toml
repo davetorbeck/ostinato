@@ -1,0 +1,10 @@
+[package]
+name = "ostinato-engine"
+description = "Realtime playback for Ostinato on the system audio device"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ostinato-core.workspace = true
+cpal.workspace = true

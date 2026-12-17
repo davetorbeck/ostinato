@@ -1,0 +1,21 @@
+target/
+.DS_Store
+
+# Audio stays out of the repo: stems, mixes and exports.
+*.wav
+*.wave
+*.aif
+*.aiff
+*.aifc
+*.flac
+*.mp3
+*.ogg
+*.oga
+*.opus
+*.m4a
+*.mp4
+*.aac
+*.zip
+
+# Saved sessions point at audio on someone's disk.
+*.ostinato
